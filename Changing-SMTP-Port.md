@@ -1,5 +1,3 @@
-# Changing SMTP Port
-
 1. Click on the File menu
 2. Select Settings
 3. Open the Connection tab
