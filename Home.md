@@ -5,12 +5,15 @@ Here is where you can find help on certain topics.  Browse the list below to see
 ## General Use
 
 * [Changing the SMTP port][2]
-* [Opening links in a browser][3]
-* [Minimizing to tray icon][4]
-* [Exiting the program][5]
+* [Deleting a Message][3]
+* [Exiting the program][4]
+* [Opening links in a browser][5]
+* [Minimizing to tray icon][6]
+
 
 [1]: https://github.com/travispessetto/OrigamiSMTP/issues
 [2]: Changing-SMTP-Port
-[3]: /Opening-Links-in-Browser
-[4]: Minimize-to-Tray
-[5]: Exiting-Program
+[3]: Deleting-Message
+[4]: Exiting-Program
+[5]: Opening-Links-in-Browser
+[6]: Minimize-to-Tray
