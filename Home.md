@@ -8,6 +8,7 @@ Here is where you can find help on certain topics.  Browse the list below to see
 * [Deleting a Message][3]
 * [Exiting the program][4]
 * [Opening links in a browser][5]
+* [Opening main window from tray][6]
 * [Minimizing to tray icon][6]
 
 
@@ -16,4 +17,5 @@ Here is where you can find help on certain topics.  Browse the list below to see
 [3]: Deleting-Message
 [4]: Exiting-Program
 [5]: Opening-Links-in-Browser
-[6]: Minimize-to-Tray
+[6]: Opening-Main-Window-from-Tray
+[7]: Minimize-to-Tray
