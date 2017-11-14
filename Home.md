@@ -11,6 +11,6 @@ Here is where you can find help on certain topics.  Browse the list below to see
 
 [1]: https://github.com/travispessetto/OrigamiSMTP/issues
 [2]: Changing-SMTP-Port
-[3]: 
-[4]:
-[5]:
+[3]: /Opening-Links-in-Browser
+[4]: Minimize-to-Tray
+[5]: Exiting-Program
