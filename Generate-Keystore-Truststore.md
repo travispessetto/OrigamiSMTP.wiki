@@ -36,6 +36,6 @@ The code expects "password" (without quotes) to be used as the password.  So, en
 
 Make sure the root CA certificate is exported and run the following command:
 
-``bat
+```bat
 "%JAVA_HOME%\bin\keytool.exe" -import -file certs\CA\Origami_CA.crt -alias -OrigamiSMTPCA -keystore truststore
 ```
