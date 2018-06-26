@@ -14,6 +14,7 @@ Here is where you can find help on certain topics.  Browse the list below to see
 ## Development
 
 * [Generating a Keystore and Truststore][8]
+* [Deploy to Sonatype]
 
 
 [1]: https://github.com/travispessetto/OrigamiSMTP/issues
