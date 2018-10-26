@@ -1,6 +1,6 @@
 # Welcome to the Origami SMTP wiki!
 
-Here is where you can find help on certain topics.  Browse the list below to see what you need help with.  If you cannot find it here please [open a ticket in our tracker][1].
+Here is where you can find help on certain topics.  Browse the list below to see what you need help with.  If you cannot find it here please [open a ticket][1].
 
 ## General Use
 
@@ -17,7 +17,7 @@ Here is where you can find help on certain topics.  Browse the list below to see
 * [Deploy to Sonatype][9]
 
 
-[1]: https://github.com/travispessetto/OrigamiSMTP/issues
+[1]: https://pessetto.com/submit-ticket/
 [2]: Changing-SMTP-Port
 [3]: Deleting-Message
 [4]: Exiting-Program
