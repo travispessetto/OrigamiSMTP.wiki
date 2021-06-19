@@ -40,6 +40,12 @@ Change owner of settings:
 sudo chown www-data:www-data /etc/msmtp_php
 ```
 
+Change the permissions of settings file to only be read/written by owner:
+
+```sh
+sudo chmod 600 /etc/msmtp_php
+```
+
 Finally, change the send mail path in php.ini:
 
 ```sh
