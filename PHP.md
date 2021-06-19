@@ -43,13 +43,13 @@ sudo chown www-data:www-data /etc/msmtp_php
 Finally, change the send mail path in php.ini:
 
 ```sh
-sudo vim /etc/php/7.2/apache2/php.ini
+sudo vim /etc/php/7.4/apache2/php.ini
 ```
 
 Find, sendmail_path and change it to the following:
 
 ```ini
-send_mail_path = "/usr/bin/msmtp -C /etc/msmtp_php -a origami -t"
+sendmail_path = "/usr/bin/msmtp -C /etc/msmtp_php -a origami -t"
 ```
 
 Everything should be setup now.
